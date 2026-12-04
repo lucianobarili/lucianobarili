@@ -8,6 +8,7 @@ Mi foco es la confiabilidad. Un modelo de lenguaje escribe con la misma segurida
 
 ### Repositorios
 
+- **[iuranovit](https://github.com/lucianobarili/iuranovit)**: presentación del producto, su arquitectura y sus decisiones de diseño, con diagramas. Sin código.
 - **citas-verificables** *(en preparación)*: controles determinísticos sobre la jurisprudencia que cita un modelo de lenguaje. Java 17, Spring Boot, mutation testing.
 
 El código de IuraNovit es privado. Los repositorios públicos son flujos extraídos de ese sistema, con datos sintéticos.
@@ -18,6 +19,6 @@ Java 17 · Spring Boot · PostgreSQL / pgvector · React · TypeScript · Docker
 
 ---
 
-**In English:** Lawyer and software developer. I build AI systems for Argentine legal practice, focused on making LLM output verifiable: the model drafts, deterministic code checks every citation, figure and date against what the system actually retrieved. Co-founder and developer of [IuraNovit](https://iuranovit.ar), in production.
+**In English:** Lawyer and software developer. I build AI systems for Argentine legal practice, focused on making LLM output verifiable: the model drafts, deterministic code checks every citation, figure and date against what the system actually retrieved. Co-founder and developer of [IuraNovit](https://iuranovit.ar), in production — [product overview](https://github.com/lucianobarili/iuranovit/blob/main/README.en.md).
 
 [LinkedIn](https://www.linkedin.com/in/lucianobarili/) · [iuranovit.ar](https://iuranovit.ar)
